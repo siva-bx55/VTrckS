@@ -32,6 +32,7 @@ CLAUDE.md
 CLAUDE.local.md
 *.local.md
 TASKS.md
+docs/screenshots/
 
 # ---- IDE / OS noise ----
 .vscode/settings.json.local
